@@ -1,0 +1,122 @@
+body{
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-emphasis: center;
+    background-color: cadetblue;
+
+}
+.container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    height: 250px;
+    gap: 30px;
+    transition: 0.3s;
+}
+.container li{
+    position: relative;
+    overflow: hidden;
+    flex: 0 0 130px;
+    border-radius: 50px;
+    cursor: pointer;
+    border-radius: 10px;
+    border: 1.2px solid #81a2bf;
+    box-shadow: 5px 10px 15px rgba(0, 0, 0, 0.4),
+    -2px -5px 10px rgba(0, 0, 0, 0.1);
+}
+.container li img{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    width: 150%;
+    height: 100%;
+    object-fit: contain;
+}
+.container li,
+.container li img
+{
+    transition: 0.3s;
+}
+.container li .content {
+    transition: 1.5s ease;
+}
+.container span {
+    text-align: center;
+    width: 75%;
+}
+
+.container h2{
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 4px;
+    margin-bottom: 3px;
+    white-space: nowrap;
+    color: #252360;
+    text-align: center;
+}
+.container p{
+    color: #000000;
+    font-size: 15px;
+    width: 100%;
+}
+.container li .content{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+    color: #ffffff;
+    padding: 15px;
+    background: 
+    linear-gradient(
+        0deg, rgb(0 0 0 / 70%) 10%;
+        rgb(255 255 255 / 0%) 100%
+    );
+    opacity: 0;
+    visibility: hidden;
+}   
+.container:hover{
+    gap: 0;
+}
+.container li .content span{
+    position: absolute;
+    z-index: 3;
+    left: 50%;
+    bottom: 0px;
+    translate: -50%;
+    scale: 0.85;
+    visibility: hidden;
+    opacity: 0;
+
+}
+.container li:hover{
+    flex: 0 1 260px;
+    scale: 1.1;
+    z-index: 10;
+    opacity: 1;
+
+}
+.container li img{
+}
+.container li:hover .content{
+    opacity: 1;
+    visibility: visible;
+}
+.container li:hover span{
+    scale: 1;
+    opacity: 1;
+    visibility: visible;
+
+}
+.titulo{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 55px;
+    color: aliceblue;
+    text-align: center;
+}
